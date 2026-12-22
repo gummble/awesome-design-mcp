@@ -68,6 +68,7 @@ Generate new UI or pull production-ready components.
   describe a component and get a polished, editable React implementation.
 - **[shadcn MCP](https://ui.shadcn.com/docs/mcp)** — browse, search, and install components
   from shadcn/ui registries via natural language.
+- **[Overprint MCP](https://github.com/vincentkoc/overprint/blob/main/docs/guide.md#agent-tools)** — list components or look up a SolidJS example and usage notes by name from a local catalogue.
 
 ## Visual QA & debugging
 
