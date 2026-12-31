@@ -68,6 +68,8 @@ Generate new UI or pull production-ready components.
   describe a component and get a polished, editable React implementation.
 - **[shadcn MCP](https://ui.shadcn.com/docs/mcp)** — browse, search, and install components
   from shadcn/ui registries via natural language.
+- **[Silt MCP](https://silt.app/docs/mcp)** — inspect a running Next.js or Vite React app on a
+  canvas and capture component states for a coding agent. Runs locally inside Silt for macOS.
 
 ## Visual QA & debugging
 
